@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Genres | BingeBox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html">Binge<span>Box</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="tv-series.html">TV Series</a>
+        <a href="genres.html" class="on">Genres</a>
+        <a href="top-picks.html">Top Picks</a>
+        <a href="about.html">About &amp; Contact</a>
+      </nav>
+    </header>
+
+    <main>
+        <h1>Genres</h1>
+        <p>Pick a mood and we will point you to something to watch.</p>
+      <div class="gens">
+        <a class="gen" href="movies.html?genre=Romance">
+          <h3>Romance</h3>
+          <p>Love stories, heartbreak and happy endings.</p>
+          <span>See romance titles</span>
+        </a>
+        <a class="gen" href="movies.html?genre=Horror">
+          <h3>Horror</h3>
+          <p>Jump scares, haunted houses and sleepless nights.</p>
+          <span>See horror titles</span>
+        </a>
+        <a class="gen" href="movies.html?genre=Comedy">
+          <h3>Comedy</h3>
+          <p>Light-hearted laughs for any mood.</p>
+          <span>See comedy titles</span>
+        </a>
+        <a class="gen" href="movies.html?genre=Action">
+          <h3>Action</h3>
+          <p>Fast chases, big fights and bigger stakes.</p>
+          <span>See action titles</span>
+        </a>
+        <a class="gen" href="movies.html?genre=Fantasy">
+          <h3>Fantasy</h3>
+          <p>Magic, myths and faraway kingdoms.</p>
+          <span>See fantasy titles</span>
+        </a>
+        <a class="gen" href="movies.html?genre=Thriller">
+          <h3>Thriller</h3>
+          <p>Twists, suspense and edge-of-your-seat tension.</p>
+          <span>See thriller titles</span>
+        </a>
+      </div>
+      <section>
+          <h2>Also in the mix</h2>
+          <p>Series that match these genres: see <a href="tv-series.html">TV Series</a></p>
+
+        <div class="grid">
+          <article class="card" data-genre="Korean" data-title="goblin">
+            <div class="poster">
+              <img src="images/goblin.jpg">
+            </div>
+            <div class="info">
+              <h3>Goblin</h3>
+              <p class="meta"><b>&#9733; 8.6</b> &nbsp;2016 &nbsp;Fantasy</p>
+              <p>An immortal goblin searches for the bride who can end his endless life.</p>
+            </div>
+          </article>
+          <article class="card" data-genre="Korean" data-title="crash landing on you">
+            <div class="poster">
+              <img src="images/crash-landing-on-you.jpg">
+            </div>
+            <div class="info">
+              <h3>Crash Landing on You</h3>
+              <p class="meta"><b>&#9733; 8.7</b> &nbsp;2019 &nbsp;Romance</p>
+              <p>A South Korean heiress paraglides into North Korea and meets an army officer.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="logo">Binge<span>Box</span></div>
+      <div class="flinks">
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="tv-series.html">TV Series</a>
+        <a href="genres.html">Genres</a>
+        <a href="top-picks.html">Top Picks</a>
+        <a href="about.html">About &amp; Contact</a>
+      </div>
+      <p>&copy; 2026 BingeBox</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

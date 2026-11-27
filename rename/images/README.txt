@@ -1,0 +1,2 @@
+Put poster images here, named like: inception.jpg, the-dark-knight.jpg, mad-max-fury-road.jpg, titanic.jpg, la-la-land.jpg, the-notebook.jpg, superbad.jpg, the-grand-budapest-hotel.jpg, get-out.jpg, the-conjuring.jpg, gone-girl.jpg, the-fellowship-of-the-ring.jpg, breaking-bad.jpg, stranger-things.jpg, game-of-thrones.jpg, wednesday.jpg, crash-landing-on-you.jpg, squid-game.jpg, goblin.jpg, ertugrul.jpg, magnificent-century.jpg, humsafar.jpg, zindagi-gulzar-hai.jpg, parizaad.jpg
+Titles without an image show a coloured placeholder.

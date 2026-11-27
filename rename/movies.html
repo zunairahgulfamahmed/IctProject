@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Movies | BingeBox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html">Binge<span>Box</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="movies.html" class="on">Movies</a>
+        <a href="tv-series.html">TV Series</a>
+        <a href="genres.html">Genres</a>
+        <a href="top-picks.html">Top Picks</a>
+        <a href="about.html">About &amp; Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="ph">
+        <h1>Movies</h1>
+        <p>Action, romance, comedy, thrillers and more.</p>
+      </div>
+      <div class="tools">
+        <input id="q" placeholder="Search movies...">
+        <div class="chips">
+          <button class="chip on" data-f="All">All</button>
+          <button class="chip" data-f="Action">Action</button>
+          <button class="chip" data-f="Comedy">Comedy</button>
+          <button class="chip" data-f="Fantasy">Fantasy</button>
+          <button class="chip" data-f="Horror">Horror</button>
+          <button class="chip" data-f="Romance">Romance</button>
+          <button class="chip" data-f="Thriller">Thriller</button>
+        </div>
+      </div>
+      <div class="grid" id="list">
+        <article class="card" data-genre="Thriller" data-title="inception">
+          <div class="poster">
+            <img src="images/inception.jpg">
+          </div>
+          <div class="info">
+            <h3>Inception</h3>
+            <p class="meta"><b>&#9733; 8.8</b> &nbsp;2010 &nbsp;Thriller</p>
+            <p>A thief who steals secrets through dreams is offered one last impossible job.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Action" data-title="the dark knight">
+          <div class="poster">
+            <img src="images/the-dark-knight.jpg">
+          </div>
+          <div class="info">
+            <h3>The Dark Knight</h3>
+            <p class="meta"><b>&#9733; 9.0</b> &nbsp;2008 &nbsp;Action</p>
+            <p>Batman faces the Joker, a criminal mastermind who pushes Gotham into chaos.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Action" data-title="mad max: fury road">
+          <div class="poster">
+            <img src="images/mad-max-fury-road.jpg">
+          </div>
+          <div class="info">
+            <h3>Mad Max: Fury Road</h3>
+            <p class="meta"><b>&#9733; 8.1</b> &nbsp;2015 &nbsp;Action</p>
+            <p>A relentless desert chase for freedom across a wasteland ruled by a tyrant.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Romance" data-title="titanic">
+          <div class="poster">
+            <img src="images/titanic.jpg">
+          </div>
+          <div class="info">
+            <h3>Titanic</h3>
+            <p class="meta"><b>&#9733; 7.9</b> &nbsp;1997 &nbsp;Romance</p>
+            <p>A young couple from different worlds fall in love aboard the doomed ship.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Romance" data-title="la la land">
+          <div class="poster">
+            <img src="images/la-la-land.jpg">
+          </div>
+          <div class="info">
+            <h3>La La Land</h3>
+            <p class="meta"><b>&#9733; 8.0</b> &nbsp;2016 &nbsp;Romance</p>
+            <p>A musician and an actress chase their dreams and each other in Los Angeles.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Romance" data-title="the notebook">
+          <div class="poster">
+            <img src="images/the-notebook.jpg">
+          </div>
+          <div class="info">
+            <h3>The Notebook</h3>
+            <p class="meta"><b>&#9733; 7.8</b> &nbsp;2004 &nbsp;Romance</p>
+            <p>A love story told across decades, from a summer romance to a lifetime.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Comedy" data-title="superbad">
+          <div class="poster">
+            <img src="images/superbad.jpg">
+          </div>
+          <div class="info">
+            <h3>Superbad</h3>
+            <p class="meta"><b>&#9733; 7.6</b> &nbsp;2007 &nbsp;Comedy</p>
+            <p>Two best friends try to make the most of their final days of high school.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Comedy" data-title="the grand budapest hotel">
+          <div class="poster">
+            <img src="images/the-grand-budapest-hotel.jpg">
+          </div>
+          <div class="info">
+            <h3>The Grand Budapest Hotel</h3>
+            <p class="meta"><b>&#9733; 8.1</b> &nbsp;2014 &nbsp;Comedy</p>
+            <p>A legendary concierge and his lobby boy get tangled in a stolen-painting caper.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Horror" data-title="get out">
+          <div class="poster">
+            <img src="images/get-out.jpg">
+          </div>
+          <div class="info">
+            <h3>Get Out</h3>
+            <p class="meta"><b>&#9733; 7.7</b> &nbsp;2017 &nbsp;Horror</p>
+            <p>A weekend with his girlfriend's family turns into a chilling discovery.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Horror" data-title="the conjuring">
+          <div class="poster">
+            <img src="images/the-conjuring.jpg">
+          </div>
+          <div class="info">
+            <h3>The Conjuring</h3>
+            <p class="meta"><b>&#9733; 7.5</b> &nbsp;2013 &nbsp;Horror</p>
+            <p>Paranormal investigators help a family terrorised by a dark presence.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Thriller" data-title="gone girl">
+          <div class="poster">
+            <img src="images/gone-girl.jpg">
+          </div>
+          <div class="info">
+            <h3>Gone Girl</h3>
+            <p class="meta"><b>&#9733; 8.1</b> &nbsp;2014 &nbsp;Thriller</p>
+            <p>A husband becomes the prime suspect when his wife disappears.</p>
+          </div>
+        </article>
+        <article class="card" data-genre="Fantasy" data-title="the fellowship of the ring">
+          <div class="poster">
+            <img src="images/the-fellowship-of-the-ring.jpg">
+          </div>
+          <div class="info">
+            <h3>The Fellowship of the Ring</h3>
+            <p class="meta"><b>&#9733; 8.9</b> &nbsp;2001 &nbsp;Fantasy</p>
+            <p>A humble hobbit sets out to destroy a ring that could end the world.</p>
+          </div>
+        </article>
+      </div>
+      <p id="none" hidden>No titles match. Try a different search or category.</p>
+    </main>
+
+    <footer>
+      <div class="logo">Binge<span>Box</span></div>
+      <div class="flinks">
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="tv-series.html">TV Series</a>
+        <a href="genres.html">Genres</a>
+        <a href="top-picks.html">Top Picks</a>
+        <a href="about.html">About &amp; Contact</a>
+      </div>
+      <p>&copy; 2026 BingeBox</p>
+    </footer>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
